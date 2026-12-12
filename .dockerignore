@@ -1,0 +1,30 @@
+# Локальные секреты и данные
+.env
+.env.*
+!.env.example
+hh_logs.db
+hh_logs.db-*
+debug_page.html
+*.log
+
+# Браузерные профили и драйвер
+.edge_profile_persistent/
+bot/_edge_profile/
+bot/temp_edge_profile/
+bot/msedgedriver.exe
+
+# Окружение и кэш
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE и git
+.idea/
+.vscode/
+.git/
+.gitignore
+.dockerignore

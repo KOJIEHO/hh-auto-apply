@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Browser profiles: cookies, sessions, saved passwords
+.edge_profile_persistent/
+bot/_edge_profile/
+bot/temp_edge_profile/
+bot/msedgedriver.exe
+
+# Local data / debug artifacts
+hh_logs.db
+hh_logs.db-*
+debug_page.html
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
